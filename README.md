@@ -6,13 +6,14 @@ I am a 20-year-old passionate software engineering student with a strong focus o
 
 ### 💻 Tech Stack
 * **Languages:** Java, C#, C/C++, PHP, JavaScript, Assembler
-* **Frontend & GUI:** HTML, CSS, JavaFX
+* **Frontend & GUI:** HTML, CSS, .NET, JavaFX
 * **Databases:** MySQL, Oracle, MS SQL Server
-* **Core Focus:** OOP and Design Patterns, Full-Stack Web Development, Data Structures
+* **Core Focus:** OOP Design Patterns, Full-Stack Web Development, Data Structures
 
 ### 🎓 Academic Background
-* **BSc Software & Internet Technologies** — TU-Varna *(GPA: 6.00)*
+* **BSc Software & Internet Technologies** — Technical University of Varna *(GPA: 6.00)*
 * **Certified Application Programmer** — National IT Career Education Program
+* **High School Diploma (Software & Hardware Sciences)** — PPMG "Acad. Nikola Obreshkov", Razgrad *(Graduated with 6.00 GPA)*
 
 ### 📫 Let's Connect
 * **Email:** fany.erdincheva@gmail.com
