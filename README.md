@@ -5,8 +5,8 @@
 I am a 20-year-old passionate software engineering student with a strong focus on Object-Oriented Programming, algorithms, web development, and relational databases. I love tackling new technical challenges, writing clean code, and building efficient applications.
 
 ### 💻 Tech Stack
-* **Languages:** Java, C#, C/C++, PHP, JavaScript, Assembler
-* **Frontend & GUI:** HTML, CSS, .NET, JavaFX
+* **Languages:** Java, Kotlin, C#, C/C++, PHP, JavaScript, Assembler
+* **Frontend & GUI:** HTML, CSS, .NET, JavaFX, Android
 * **Databases:** MySQL, Oracle, MS SQL Server
 * **Core Focus:** OOP Design Patterns, Full-Stack Web Development, Data Structures
 
